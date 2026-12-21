@@ -1,0 +1,81 @@
+{
+  "scenario": "a queue uid that cannot be one path segment names no entry: notFound without a request, for every call that takes an entry",
+  "kind": "client",
+  "steps": [
+    {
+      "call": "status",
+      "args": {
+        "entry": {
+          "queueUid": "../register",
+          "visitReason": null
+        }
+      },
+      "result": {
+        "error": {
+          "case": "notFound"
+        }
+      }
+    },
+    {
+      "call": "joinPayload",
+      "args": {
+        "entry": {
+          "queueUid": "../register",
+          "visitReason": null
+        }
+      },
+      "result": {
+        "error": {
+          "case": "notFound"
+        }
+      }
+    },
+    {
+      "call": "leave",
+      "args": {
+        "entry": {
+          "queueUid": "../register",
+          "visitReason": null
+        }
+      },
+      "result": {
+        "error": {
+          "case": "notFound"
+        }
+      }
+    },
+    {
+      "call": "phone",
+      "args": {
+        "entry": {
+          "queueUid": "../register",
+          "visitReason": null
+        }
+      },
+      "result": {
+        "error": {
+          "case": "notFound"
+        }
+      }
+    },
+    {
+      "call": "setPhone",
+      "args": {
+        "entry": {
+          "queueUid": "../register",
+          "visitReason": null
+        },
+        "phoneNumber": "555-0100"
+      },
+      "result": {
+        "error": {
+          "case": "notFound"
+        }
+      }
+    }
+  ],
+  "routes": {},
+  "expected": {
+    "requests": []
+  }
+}

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rx_questionnaire_close">Close</string>
+    <string name="rx_questionnaire_progress">Page %1$d of %2$d</string>
+    <string name="rx_questionnaire_loading">Loading the questionnaire …</string>
+    <string name="rx_questionnaire_submitting">Sending your answers …</string>
+    <string name="rx_questionnaire_sent">Your answers were sent</string>
+    <string name="rx_questionnaire_sent_message">Thank you.</string>
+    <string name="rx_questionnaire_load_failed">The questionnaire could not be loaded</string>
+    <string name="rx_questionnaire_load_failed_network_message">Check your connection and try again.</string>
+    <string name="rx_questionnaire_load_failed_message">Try again in a moment.</string>
+    <string name="rx_questionnaire_try_again">Try again</string>
+    <string name="rx_questionnaire_unavailable">This questionnaire is not available</string>
+    <string name="rx_questionnaire_unavailable_message">Please try again later.</string>
+    <string name="rx_questionnaire_submit_invalid">Some answers were not accepted. Check your answers and send them again.</string>
+    <string name="rx_questionnaire_submit_offline">Your answers could not be sent. Check your connection and try again.</string>
+    <string name="rx_questionnaire_submit_failed">Your answers could not be sent. Try again in a moment.</string>
+    <string name="rx_questionnaire_submit_too_large">The answers are too large to send. Use smaller files and send them again.</string>
+</resources>

@@ -1,0 +1,81 @@
+{
+  "scenario": "a queue uid with a character an HTTP header cannot carry names no entry: notFound without a request, for every call that takes an entry",
+  "kind": "client",
+  "steps": [
+    {
+      "call": "status",
+      "args": {
+        "entry": {
+          "queueUid": "queue-0001\r\nX-Injected: 1",
+          "visitReason": null
+        }
+      },
+      "result": {
+        "error": {
+          "case": "notFound"
+        }
+      }
+    },
+    {
+      "call": "joinPayload",
+      "args": {
+        "entry": {
+          "queueUid": "queue-0001\r\nX-Injected: 1",
+          "visitReason": null
+        }
+      },
+      "result": {
+        "error": {
+          "case": "notFound"
+        }
+      }
+    },
+    {
+      "call": "leave",
+      "args": {
+        "entry": {
+          "queueUid": "queue-0001\r\nX-Injected: 1",
+          "visitReason": null
+        }
+      },
+      "result": {
+        "error": {
+          "case": "notFound"
+        }
+      }
+    },
+    {
+      "call": "phone",
+      "args": {
+        "entry": {
+          "queueUid": "queue-0001\r\nX-Injected: 1",
+          "visitReason": null
+        }
+      },
+      "result": {
+        "error": {
+          "case": "notFound"
+        }
+      }
+    },
+    {
+      "call": "setPhone",
+      "args": {
+        "entry": {
+          "queueUid": "queue-0001\r\nX-Injected: 1",
+          "visitReason": null
+        },
+        "phoneNumber": "555-0100"
+      },
+      "result": {
+        "error": {
+          "case": "notFound"
+        }
+      }
+    }
+  ],
+  "routes": {},
+  "expected": {
+    "requests": []
+  }
+}

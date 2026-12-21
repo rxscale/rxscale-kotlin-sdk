@@ -1,0 +1,6 @@
+RxScale Patient SDK for Android
+Copyright 2026 RxScale
+
+The video module (com.rxscale.patient:video) depends on the Jitsi Meet SDK, licensed under the
+Apache License 2.0. Gradle downloads it from Jitsi's Maven repository
+(https://github.com/jitsi/jitsi-maven-repository); it is not part of this repository.

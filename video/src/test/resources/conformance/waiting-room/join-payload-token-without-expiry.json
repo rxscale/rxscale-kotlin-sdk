@@ -1,0 +1,49 @@
+{
+  "scenario": "a video token without a readable exp cannot be used: the answer has no expires_at, so it is a server failure, without reading the configuration",
+  "kind": "client",
+  "jwts": {
+    "video": {
+      "sub": "meet.example.com",
+      "room": "wr-0123456789abcdef"
+    }
+  },
+  "steps": [
+    {
+      "call": "joinPayload",
+      "args": {
+        "entry": {
+          "queueUid": "queue-0001",
+          "visitReason": "Medication review"
+        }
+      },
+      "result": {
+        "error": {
+          "case": "server",
+          "status": 200
+        }
+      }
+    }
+  ],
+  "routes": {
+    "GET /v1/patient/waiting-room/queue-0001/video-token": [
+      {
+        "status": 200,
+        "json": {
+          "token": "$jwt:video",
+          "video_room_id": "wr-0123456789abcdef"
+        }
+      }
+    ]
+  },
+  "expected": {
+    "requests": [
+      {
+        "route": "GET /v1/patient/waiting-room/queue-0001/video-token",
+        "bookingToken": false,
+        "headers": {
+          "Authorization": "Queue queue-0001"
+        }
+      }
+    ]
+  }
+}

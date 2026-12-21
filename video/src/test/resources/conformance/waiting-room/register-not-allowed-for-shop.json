@@ -1,0 +1,41 @@
+{
+  "scenario": "a shop that does not let patients register themselves answers 404 with its own message: notFound",
+  "kind": "client",
+  "steps": [
+    {
+      "call": "register",
+      "args": {
+        "shopUid": "shop-0001",
+        "patientProfileUid": "patient-0001",
+        "preferredDoctorUid": null,
+        "visitReason": null
+      },
+      "result": {
+        "error": {
+          "case": "notFound"
+        }
+      }
+    }
+  ],
+  "routes": {
+    "POST /v1/patient/waiting-room/register": [
+      {
+        "status": 404,
+        "json": {
+          "error": "Self-registration not allowed for this shop"
+        }
+      }
+    ]
+  },
+  "expected": {
+    "requests": [
+      {
+        "route": "POST /v1/patient/waiting-room/register",
+        "bookingToken": false,
+        "headers": {
+          "Authorization": null
+        }
+      }
+    ]
+  }
+}

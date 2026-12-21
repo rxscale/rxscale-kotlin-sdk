@@ -1,0 +1,49 @@
+{
+  "scenario": "an entry the server timed out is timedOut",
+  "kind": "client",
+  "steps": [
+    {
+      "call": "status",
+      "args": {
+        "entry": {
+          "queueUid": "queue-0001",
+          "visitReason": "Medication review"
+        }
+      },
+      "result": {
+        "value": {
+          "case": "timedOut"
+        }
+      }
+    }
+  ],
+  "routes": {
+    "GET /v1/patient/waiting-room/queue-0001/status": [
+      {
+        "status": 200,
+        "json": {
+          "queue_uid": "queue-0001",
+          "status": "TIMED_OUT",
+          "position": 0,
+          "estimated_wait_minutes": 0,
+          "any_doctors_online": true,
+          "online_doctor_count": 2,
+          "video_room_id": null,
+          "allocated_at": null
+        }
+      }
+    ]
+  },
+  "expected": {
+    "requests": [
+      {
+        "route": "GET /v1/patient/waiting-room/queue-0001/status",
+        "bookingToken": false,
+        "headers": {
+          "Authorization": "Queue queue-0001"
+        },
+        "text": ""
+      }
+    ]
+  }
+}

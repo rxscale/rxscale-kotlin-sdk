@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rx_storefront_back">Zurück</string>
+    <string name="rx_storefront_continue">Weiter</string>
+    <string name="rx_storefront_try_again">Erneut versuchen</string>
+    <string name="rx_storefront_loading">Der Shop wird geladen…</string>
+    <string name="rx_storefront_load_failed">Der Shop konnte nicht geladen werden</string>
+    <string name="rx_storefront_load_failed_offline">Prüfen Sie Ihre Verbindung und versuchen Sie es erneut.</string>
+    <string name="rx_storefront_load_failed_server">Versuchen Sie es gleich noch einmal.</string>
+    <string name="rx_storefront_load_failed_cannot_pay">Dieser Shop nimmt gerade keine Anfragen an. Versuchen Sie es später erneut.</string>
+    <string name="rx_storefront_unavailable">Dieser Shop ist nicht verfügbar</string>
+    <string name="rx_storefront_unavailable_message">Hier können zurzeit keine Anfragen gestellt werden.</string>
+    <string name="rx_storefront_refused_message">Der Fragebogen dieses Shops kann in dieser App nicht beantwortet werden.</string>
+
+    <string name="rx_storefront_email_title">Ihre E-Mail-Adresse</string>
+    <string name="rx_storefront_email_text">Wir senden Ihnen einen Code, um Ihre Adresse zu bestätigen. Ihre Anfrage wird unter dieser Adresse geführt.</string>
+    <string name="rx_storefront_email_label">E-Mail-Adresse</string>
+    <string name="rx_storefront_send_code">Code senden</string>
+    <string name="rx_storefront_send_code_in">Code senden in %1$d s</string>
+
+    <string name="rx_storefront_code_title">Code eingeben</string>
+    <string name="rx_storefront_code_text">Wir haben einen 6-stelligen Code an %1$s gesendet. Er ist 15 Minuten gültig.</string>
+    <string name="rx_storefront_code_label">6-stelliger Code</string>
+    <string name="rx_storefront_confirm">Bestätigen</string>
+    <string name="rx_storefront_resend">Neuen Code senden</string>
+    <string name="rx_storefront_resend_in">Neuen Code senden in %1$d s</string>
+
+    <string name="rx_storefront_questionnaire_title">Fragebogen</string>
+
+    <string name="rx_storefront_details_title">Ihre Angaben</string>
+    <string name="rx_storefront_details_text">Der Shop benötigt diese Angaben für Ihre Anfrage.</string>
+    <string name="rx_storefront_date_hint">Als TT.MM.JJJJ oder JJJJ-MM-TT</string>
+
+    <string name="rx_storefront_address_title">Adresse und Apotheke</string>
+    <string name="rx_storefront_address_text">Ihre Wohnadresse, damit die Apotheke weiß, wem das Rezept gehört.</string>
+    <string name="rx_storefront_first_name">Vorname</string>
+    <string name="rx_storefront_last_name">Nachname</string>
+    <string name="rx_storefront_street">Straße</string>
+    <string name="rx_storefront_house_number">Hausnummer</string>
+    <string name="rx_storefront_zip_code">Postleitzahl</string>
+    <string name="rx_storefront_city">Ort</string>
+    <string name="rx_storefront_country">Ländercode, zum Beispiel DE</string>
+    <string name="rx_storefront_pharmacy_email">E-Mail-Adresse Ihrer Apotheke</string>
+    <string name="rx_storefront_pharmacy_text">Das unterschriebene Rezept wird an diese Adresse gesendet. Prüfen Sie sie sorgfältig: Ist sie falsch, erreicht das Rezept Ihre Apotheke womöglich nicht.</string>
+
+    <string name="rx_storefront_review_title">Vor dem Bezahlen</string>
+    <string name="rx_storefront_review_text">Sie bezahlen für die ärztliche Prüfung Ihrer Anfrage. Die Ärztin oder der Arzt entscheidet, ob ein Rezept ausgestellt wird; eine Ablehnung ist möglich.</string>
+    <string name="rx_storefront_fee">Prüfgebühr: %1$s</string>
+    <string name="rx_storefront_test_mode">Testmodus: Es wird kein Geld abgebucht.</string>
+    <string name="rx_storefront_required">(erforderlich)</string>
+    <string name="rx_storefront_pay">%1$s bezahlen</string>
+
+    <string name="rx_storefront_payment_title">Zahlung abschließen</string>
+    <string name="rx_storefront_payment_text">Die Zahlungsseite öffnet sich in Ihrem Browser. Schließen Sie sie nach dem Bezahlen, um hierher zurückzukehren.</string>
+    <string name="rx_storefront_open_payment">Zahlungsseite erneut öffnen</string>
+
+    <string name="rx_storefront_status_title">Ihre Anfrage</string>
+    <string name="rx_storefront_status_checking">Der Status Ihrer Anfrage wird abgerufen…</string>
+    <string name="rx_storefront_status_awaiting_payment">Warten auf Ihre Zahlung</string>
+    <string name="rx_storefront_status_awaiting_payment_detail">Wenn Sie gerade bezahlt haben, kann das einige Sekunden dauern.</string>
+    <string name="rx_storefront_status_awaiting_payment_open_detail">Wenn Sie noch nicht bezahlt haben, öffnen Sie die Zahlungsseite erneut. Wenn Sie gerade bezahlt haben, kann das einige Sekunden dauern.</string>
+    <string name="rx_storefront_status_payment_failed">Ihre Zahlung wurde nicht abgeschlossen</string>
+    <string name="rx_storefront_status_payment_failed_detail">Es wurde kein Geld abgebucht, und Ihre Anfrage wurde nicht zur Prüfung gesendet. Sie können eine neue Anfrage stellen.</string>
+    <string name="rx_storefront_status_awaiting_review">Ihre Zahlung ist eingegangen</string>
+    <string name="rx_storefront_status_awaiting_review_detail">Ihre Anfrage wird an eine Ärztin oder einen Arzt weitergegeben.</string>
+    <string name="rx_storefront_status_in_review">Ihre Anfrage liegt bei einer Ärztin oder einem Arzt</string>
+    <string name="rx_storefront_status_in_review_detail">Das Ergebnis erscheint hier. Wird ein Rezept ausgestellt, meldet sich Ihre Apotheke bei Ihnen.</string>
+    <string name="rx_storefront_status_signed">Ein Rezept wurde an Ihre Apotheke gesendet</string>
+    <string name="rx_storefront_status_signed_detail">Ihre Apotheke meldet sich bei Ihnen wegen des Medikaments.</string>
+    <string name="rx_storefront_status_declined">Es wurde kein Rezept ausgestellt</string>
+    <string name="rx_storefront_status_declined_detail">Eine Ärztin oder ein Arzt hat Ihre Anfrage geprüft und kein Rezept ausgestellt. An Ihre Apotheke wurde nichts gesendet.</string>
+    <string name="rx_storefront_status_refunded">Ihre Prüfgebühr wurde erstattet</string>
+    <string name="rx_storefront_status_refunded_detail">Bis das Geld auf Ihrem Konto ist, kann es einige Tage dauern.</string>
+    <string name="rx_storefront_status_needs_attention">Bei Ihrer Anfrage muss jemand nachsehen</string>
+    <string name="rx_storefront_status_needs_attention_detail">Ihre Zahlung ist eingegangen, aber Ihre Anfrage hat keine Ärztin und keinen Arzt erreicht. Wenden Sie sich an den Shop, damit dies geklärt werden kann.</string>
+    <string name="rx_storefront_status_unknown">Ihre Anfrage wird bearbeitet</string>
+    <string name="rx_storefront_status_unknown_detail">Schauen Sie später wieder hier vorbei.</string>
+    <string name="rx_storefront_status_not_found">Diese Anfrage kann nicht mehr angezeigt werden</string>
+    <string name="rx_storefront_status_not_found_detail">Wenden Sie sich bei Fragen dazu an den Shop.</string>
+    <string name="rx_storefront_status_failed">Der Status konnte nicht geladen werden</string>
+    <string name="rx_storefront_status_failed_detail">Versuchen Sie es gleich noch einmal.</string>
+    <string name="rx_storefront_status_stale">Der Status konnte nicht aktualisiert werden. Er wird gleich erneut abgerufen.</string>
+    <string name="rx_storefront_destination">Das Rezept geht an %1$s</string>
+    <string name="rx_storefront_destination_sent">Das Rezept wurde an %1$s gesendet</string>
+    <string name="rx_storefront_new_request">Neue Anfrage stellen</string>
+
+    <string name="rx_storefront_notice_offline">Keine Verbindung. Prüfen Sie sie und versuchen Sie es erneut.</string>
+    <string name="rx_storefront_notice_server">Etwas ist schiefgegangen. Versuchen Sie es gleich noch einmal.</string>
+    <string name="rx_storefront_notice_rate_limited">Zu viele Versuche. Warten Sie einen Moment und versuchen Sie es erneut.</string>
+    <string name="rx_storefront_notice_code_sent_again">Wir haben Ihnen einen neuen Code gesendet. Der vorherige gilt nicht mehr.</string>
+    <string name="rx_storefront_notice_confirmation_expired">Ihre Bestätigung ist abgelaufen. Bestätigen Sie Ihre E-Mail-Adresse erneut.</string>
+    <string name="rx_storefront_notice_request_refused">Ihre Anfrage wurde nicht angenommen. Prüfen Sie Ihre Angaben und versuchen Sie es erneut.</string>
+    <string name="rx_storefront_notice_too_large">Ihre Antworten sind zu lang zum Senden. Kürzen Sie sie und versuchen Sie es erneut.</string>
+    <string name="rx_storefront_notice_cannot_pay">Dieser Shop kann gerade keine Zahlungen annehmen. Versuchen Sie es später erneut.</string>
+    <string name="rx_storefront_notice_payment_page_failed">Die Zahlungsseite konnte nicht geöffnet werden.</string>
+
+    <string name="rx_storefront_problem_required">Füllen Sie dieses Feld aus.</string>
+    <string name="rx_storefront_problem_email">Geben Sie eine gültige E-Mail-Adresse ein.</string>
+    <string name="rx_storefront_problem_code">Geben Sie den 6-stelligen Code ein.</string>
+    <string name="rx_storefront_problem_code_refused">Dieser Code ist falsch oder abgelaufen. Prüfen Sie ihn oder lassen Sie sich einen neuen Code senden.</string>
+    <string name="rx_storefront_problem_name_too_short">Geben Sie mindestens 2 Zeichen ein.</string>
+    <string name="rx_storefront_problem_country">Geben Sie einen Ländercode aus zwei Buchstaben ein, zum Beispiel DE.</string>
+    <string name="rx_storefront_problem_date">Geben Sie ein Datum als TT.MM.JJJJ oder JJJJ-MM-TT ein.</string>
+    <string name="rx_storefront_problem_too_young">Sie müssen mindestens 18 Jahre alt sein, um eine Anfrage zu stellen.</string>
+    <string name="rx_storefront_problem_own_address">Geben Sie die Adresse Ihrer Apotheke ein, nicht Ihre eigene.</string>
+    <string name="rx_storefront_problem_not_confirmed">Bestätigen Sie dies, um fortzufahren.</string>
+    <string name="rx_storefront_problem_not_accepted">Diese Angabe wurde nicht angenommen. Prüfen Sie sie.</string>
+</resources>

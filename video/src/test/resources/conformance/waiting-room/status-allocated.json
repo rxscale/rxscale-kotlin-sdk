@@ -1,0 +1,49 @@
+{
+  "scenario": "an entry a doctor accepted is allocated; position, wait and room are not part of the status",
+  "kind": "client",
+  "steps": [
+    {
+      "call": "status",
+      "args": {
+        "entry": {
+          "queueUid": "queue-0001",
+          "visitReason": "Medication review"
+        }
+      },
+      "result": {
+        "value": {
+          "case": "allocated"
+        }
+      }
+    }
+  ],
+  "routes": {
+    "GET /v1/patient/waiting-room/queue-0001/status": [
+      {
+        "status": 200,
+        "json": {
+          "queue_uid": "queue-0001",
+          "status": "ALLOCATED",
+          "position": 0,
+          "estimated_wait_minutes": 0,
+          "any_doctors_online": true,
+          "online_doctor_count": 1,
+          "video_room_id": "wr-0123456789abcdef",
+          "allocated_at": 1800000600
+        }
+      }
+    ]
+  },
+  "expected": {
+    "requests": [
+      {
+        "route": "GET /v1/patient/waiting-room/queue-0001/status",
+        "bookingToken": false,
+        "headers": {
+          "Authorization": "Queue queue-0001"
+        },
+        "text": ""
+      }
+    ]
+  }
+}

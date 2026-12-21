@@ -1,0 +1,49 @@
+{
+  "scenario": "register leaves out an unset preferred doctor and visit reason instead of sending null",
+  "kind": "client",
+  "steps": [
+    {
+      "call": "register",
+      "args": {
+        "shopUid": "shop-0001",
+        "patientProfileUid": "patient-0001",
+        "preferredDoctorUid": null,
+        "visitReason": null
+      },
+      "result": {
+        "value": {
+          "queueUid": "queue-0001",
+          "visitReason": null
+        }
+      }
+    }
+  ],
+  "routes": {
+    "POST /v1/patient/waiting-room/register": [
+      {
+        "status": 201,
+        "json": {
+          "queue_uid": "queue-0001",
+          "position": 1,
+          "estimated_wait_minutes": 0
+        }
+      }
+    ]
+  },
+  "expected": {
+    "requests": [
+      {
+        "route": "POST /v1/patient/waiting-room/register",
+        "bookingToken": false,
+        "headers": {
+          "Authorization": null,
+          "Content-Type": "application/json"
+        },
+        "json": {
+          "shop_uid": "shop-0001",
+          "patient_profile_uid": "patient-0001"
+        }
+      }
+    ]
+  }
+}

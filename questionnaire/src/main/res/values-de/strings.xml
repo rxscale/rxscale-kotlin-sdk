@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rx_questionnaire_close">Schließen</string>
+    <string name="rx_questionnaire_progress">Seite %1$d von %2$d</string>
+    <string name="rx_questionnaire_loading">Der Fragebogen wird geladen …</string>
+    <string name="rx_questionnaire_submitting">Ihre Antworten werden gesendet …</string>
+    <string name="rx_questionnaire_sent">Ihre Antworten wurden gesendet</string>
+    <string name="rx_questionnaire_sent_message">Vielen Dank.</string>
+    <string name="rx_questionnaire_load_failed">Der Fragebogen konnte nicht geladen werden</string>
+    <string name="rx_questionnaire_load_failed_network_message">Prüfen Sie Ihre Verbindung und versuchen Sie es dann erneut.</string>
+    <string name="rx_questionnaire_load_failed_message">Versuchen Sie es gleich noch einmal.</string>
+    <string name="rx_questionnaire_try_again">Erneut versuchen</string>
+    <string name="rx_questionnaire_unavailable">Dieser Fragebogen ist nicht verfügbar</string>
+    <string name="rx_questionnaire_unavailable_message">Bitte versuchen Sie es später erneut.</string>
+    <string name="rx_questionnaire_submit_invalid">Einige Antworten wurden nicht angenommen. Prüfen Sie Ihre Antworten und senden Sie sie erneut.</string>
+    <string name="rx_questionnaire_submit_offline">Ihre Antworten konnten nicht gesendet werden. Prüfen Sie Ihre Verbindung und versuchen Sie es dann erneut.</string>
+    <string name="rx_questionnaire_submit_failed">Ihre Antworten konnten nicht gesendet werden. Versuchen Sie es gleich noch einmal.</string>
+    <string name="rx_questionnaire_submit_too_large">Die Antworten sind zu groß zum Senden. Verwenden Sie kleinere Dateien und senden Sie sie erneut.</string>
+</resources>

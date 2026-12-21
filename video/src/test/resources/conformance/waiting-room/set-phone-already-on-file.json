@@ -1,0 +1,46 @@
+{
+  "scenario": "a number already on file is never replaced: 409 is conflict with the server's message",
+  "kind": "client",
+  "steps": [
+    {
+      "call": "setPhone",
+      "args": {
+        "entry": {
+          "queueUid": "queue-0001",
+          "visitReason": "Medication review"
+        },
+        "phoneNumber": "555-0100"
+      },
+      "result": {
+        "error": {
+          "case": "conflict",
+          "message": "A phone number is already on file"
+        }
+      }
+    }
+  ],
+  "routes": {
+    "PUT /v1/patient/waiting-room/queue-0001/phone": [
+      {
+        "status": 409,
+        "json": {
+          "error": "A phone number is already on file"
+        }
+      }
+    ]
+  },
+  "expected": {
+    "requests": [
+      {
+        "route": "PUT /v1/patient/waiting-room/queue-0001/phone",
+        "bookingToken": false,
+        "headers": {
+          "Authorization": "Queue queue-0001"
+        },
+        "json": {
+          "phone_number": "555-0100"
+        }
+      }
+    ]
+  }
+}

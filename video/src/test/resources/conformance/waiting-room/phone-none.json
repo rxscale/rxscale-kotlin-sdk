@@ -1,0 +1,43 @@
+{
+  "scenario": "without a number on file the server sends an empty masked number, which the SDK reads as none",
+  "kind": "client",
+  "steps": [
+    {
+      "call": "phone",
+      "args": {
+        "entry": {
+          "queueUid": "queue-0001",
+          "visitReason": "Medication review"
+        }
+      },
+      "result": {
+        "value": {
+          "hasPhone": false,
+          "maskedNumber": null
+        }
+      }
+    }
+  ],
+  "routes": {
+    "GET /v1/patient/waiting-room/queue-0001/phone": [
+      {
+        "status": 200,
+        "json": {
+          "has_phone": false,
+          "phone_masked": ""
+        }
+      }
+    ]
+  },
+  "expected": {
+    "requests": [
+      {
+        "route": "GET /v1/patient/waiting-room/queue-0001/phone",
+        "bookingToken": false,
+        "headers": {
+          "Authorization": "Queue queue-0001"
+        }
+      }
+    ]
+  }
+}

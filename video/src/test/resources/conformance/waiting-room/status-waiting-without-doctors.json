@@ -1,0 +1,52 @@
+{
+  "scenario": "a waiting entry while no doctor is online reads doctorsOnline 0",
+  "kind": "client",
+  "steps": [
+    {
+      "call": "status",
+      "args": {
+        "entry": {
+          "queueUid": "queue-0001",
+          "visitReason": "Medication review"
+        }
+      },
+      "result": {
+        "value": {
+          "case": "waiting",
+          "position": 1,
+          "estimatedWaitMinutes": 0,
+          "doctorsOnline": 0
+        }
+      }
+    }
+  ],
+  "routes": {
+    "GET /v1/patient/waiting-room/queue-0001/status": [
+      {
+        "status": 200,
+        "json": {
+          "queue_uid": "queue-0001",
+          "status": "WAITING",
+          "position": 1,
+          "estimated_wait_minutes": 0,
+          "any_doctors_online": false,
+          "online_doctor_count": 0,
+          "video_room_id": null,
+          "allocated_at": null
+        }
+      }
+    ]
+  },
+  "expected": {
+    "requests": [
+      {
+        "route": "GET /v1/patient/waiting-room/queue-0001/status",
+        "bookingToken": false,
+        "headers": {
+          "Authorization": "Queue queue-0001"
+        },
+        "text": ""
+      }
+    ]
+  }
+}

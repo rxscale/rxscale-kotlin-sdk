@@ -1,0 +1,44 @@
+{
+  "scenario": "setPhone sends the number with PUT and the Queue credential",
+  "kind": "client",
+  "steps": [
+    {
+      "call": "setPhone",
+      "args": {
+        "entry": {
+          "queueUid": "queue-0001",
+          "visitReason": "Medication review"
+        },
+        "phoneNumber": "555-0100"
+      },
+      "result": {
+        "value": null
+      }
+    }
+  ],
+  "routes": {
+    "PUT /v1/patient/waiting-room/queue-0001/phone": [
+      {
+        "status": 200,
+        "json": {
+          "message": "Phone number updated"
+        }
+      }
+    ]
+  },
+  "expected": {
+    "requests": [
+      {
+        "route": "PUT /v1/patient/waiting-room/queue-0001/phone",
+        "bookingToken": false,
+        "headers": {
+          "Authorization": "Queue queue-0001",
+          "Content-Type": "application/json"
+        },
+        "json": {
+          "phone_number": "555-0100"
+        }
+      }
+    ]
+  }
+}

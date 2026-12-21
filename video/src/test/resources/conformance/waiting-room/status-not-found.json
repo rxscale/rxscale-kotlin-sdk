@@ -1,0 +1,41 @@
+{
+  "scenario": "an unknown entry, or a queue uid that does not match the credential, answers 404: notFound",
+  "kind": "client",
+  "steps": [
+    {
+      "call": "status",
+      "args": {
+        "entry": {
+          "queueUid": "queue-0001",
+          "visitReason": "Medication review"
+        }
+      },
+      "result": {
+        "error": {
+          "case": "notFound"
+        }
+      }
+    }
+  ],
+  "routes": {
+    "GET /v1/patient/waiting-room/queue-0001/status": [
+      {
+        "status": 404,
+        "json": {
+          "error": "Resource not found"
+        }
+      }
+    ]
+  },
+  "expected": {
+    "requests": [
+      {
+        "route": "GET /v1/patient/waiting-room/queue-0001/status",
+        "bookingToken": false,
+        "headers": {
+          "Authorization": "Queue queue-0001"
+        }
+      }
+    ]
+  }
+}

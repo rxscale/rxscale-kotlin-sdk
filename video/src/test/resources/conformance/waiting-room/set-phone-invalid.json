@@ -1,0 +1,55 @@
+{
+  "scenario": "a number shorter than 5 or longer than 20 characters is refused by the server: validation on phone_number",
+  "kind": "client",
+  "steps": [
+    {
+      "call": "setPhone",
+      "args": {
+        "entry": {
+          "queueUid": "queue-0001",
+          "visitReason": "Medication review"
+        },
+        "phoneNumber": "5550"
+      },
+      "result": {
+        "error": {
+          "case": "validation",
+          "fields": {
+            "phone_number": [
+              "Length must be between 5 and 20."
+            ]
+          },
+          "messages": []
+        }
+      }
+    }
+  ],
+  "routes": {
+    "PUT /v1/patient/waiting-room/queue-0001/phone": [
+      {
+        "status": 400,
+        "json": {
+          "error": {
+            "phone_number": [
+              "Length must be between 5 and 20."
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "expected": {
+    "requests": [
+      {
+        "route": "PUT /v1/patient/waiting-room/queue-0001/phone",
+        "bookingToken": false,
+        "headers": {
+          "Authorization": "Queue queue-0001"
+        },
+        "json": {
+          "phone_number": "5550"
+        }
+      }
+    ]
+  }
+}

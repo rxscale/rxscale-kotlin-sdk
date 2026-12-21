@@ -1,0 +1,90 @@
+{
+  "scenario": "joinPayload reads the video token with the Queue credential, takes the expiry from the token's exp, and resolves the video server and the room title like every join",
+  "kind": "client",
+  "jwts": {
+    "video": {
+      "sub": "meet.example.com",
+      "room": "wr-0123456789abcdef",
+      "exp": 1800007200
+    }
+  },
+  "steps": [
+    {
+      "call": "joinPayload",
+      "args": {
+        "entry": {
+          "queueUid": "queue-0001",
+          "visitReason": "Medication review"
+        }
+      },
+      "result": {
+        "value": {
+          "roomName": "wr-0123456789abcdef",
+          "token": "$jwt:video",
+          "expiresAt": 1800007200,
+          "serverUrl": "https://meet.example.com",
+          "displayTitle": "Example Clinic"
+        }
+      }
+    }
+  ],
+  "routes": {
+    "GET /v1/patient/waiting-room/queue-0001/video-token": [
+      {
+        "status": 200,
+        "json": {
+          "token": "$jwt:video",
+          "video_room_id": "wr-0123456789abcdef"
+        }
+      }
+    ],
+    "GET /v1/patient/sdk-config": [
+      {
+        "status": 200,
+        "headers": {
+          "Cache-Control": "no-store"
+        },
+        "json": {
+          "video": {
+            "provider": "jitsi",
+            "server_url": "https://meet.example.com"
+          }
+        }
+      }
+    ],
+    "GET /v1/patient/meeting-rooms/wr-0123456789abcdef/display-title": [
+      {
+        "status": 200,
+        "json": {
+          "display_title": "Example Clinic"
+        }
+      }
+    ]
+  },
+  "expected": {
+    "requests": [
+      {
+        "route": "GET /v1/patient/waiting-room/queue-0001/video-token",
+        "bookingToken": false,
+        "headers": {
+          "Authorization": "Queue queue-0001"
+        },
+        "text": ""
+      },
+      {
+        "route": "GET /v1/patient/sdk-config",
+        "bookingToken": false,
+        "headers": {
+          "Authorization": null
+        }
+      },
+      {
+        "route": "GET /v1/patient/meeting-rooms/wr-0123456789abcdef/display-title",
+        "bookingToken": false,
+        "headers": {
+          "Authorization": null
+        }
+      }
+    ]
+  }
+}

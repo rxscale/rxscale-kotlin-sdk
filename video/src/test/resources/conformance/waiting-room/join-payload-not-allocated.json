@@ -1,0 +1,45 @@
+{
+  "scenario": "the video token of an entry no doctor has accepted yet is refused with 400: validation with the server's message",
+  "kind": "client",
+  "steps": [
+    {
+      "call": "joinPayload",
+      "args": {
+        "entry": {
+          "queueUid": "queue-0001",
+          "visitReason": "Medication review"
+        }
+      },
+      "result": {
+        "error": {
+          "case": "validation",
+          "fields": {},
+          "messages": [
+            "Not yet allocated to a doctor"
+          ]
+        }
+      }
+    }
+  ],
+  "routes": {
+    "GET /v1/patient/waiting-room/queue-0001/video-token": [
+      {
+        "status": 400,
+        "json": {
+          "error": "Not yet allocated to a doctor"
+        }
+      }
+    ]
+  },
+  "expected": {
+    "requests": [
+      {
+        "route": "GET /v1/patient/waiting-room/queue-0001/video-token",
+        "bookingToken": false,
+        "headers": {
+          "Authorization": "Queue queue-0001"
+        }
+      }
+    ]
+  }
+}

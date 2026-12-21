@@ -1,0 +1,57 @@
+{
+  "scenario": "onlineDoctors sends the shop as the only query parameter, without a credential, and lists the doctors online",
+  "kind": "client",
+  "steps": [
+    {
+      "call": "onlineDoctors",
+      "args": {
+        "shopUid": "shop-0001"
+      },
+      "result": {
+        "value": [
+          {
+            "uid": "doctor-0001",
+            "displayName": "Dr. Jane Doe"
+          },
+          {
+            "uid": "doctor-0002",
+            "displayName": "Dr. John Doe"
+          }
+        ]
+      }
+    }
+  ],
+  "routes": {
+    "GET /v1/patient/waiting-room/online-doctors": [
+      {
+        "status": 200,
+        "json": {
+          "doctors": [
+            {
+              "uid": "doctor-0001",
+              "display_name": "Dr. Jane Doe"
+            },
+            {
+              "uid": "doctor-0002",
+              "display_name": "Dr. John Doe"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "expected": {
+    "requests": [
+      {
+        "route": "GET /v1/patient/waiting-room/online-doctors",
+        "bookingToken": false,
+        "headers": {
+          "Authorization": null
+        },
+        "query": {
+          "shop_uid": "shop-0001"
+        }
+      }
+    ]
+  }
+}

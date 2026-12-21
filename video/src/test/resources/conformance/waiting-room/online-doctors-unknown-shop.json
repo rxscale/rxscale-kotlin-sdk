@@ -1,0 +1,41 @@
+{
+  "scenario": "an unknown shop answers 404 with its own message: notFound",
+  "kind": "client",
+  "steps": [
+    {
+      "call": "onlineDoctors",
+      "args": {
+        "shopUid": "shop-0009"
+      },
+      "result": {
+        "error": {
+          "case": "notFound"
+        }
+      }
+    }
+  ],
+  "routes": {
+    "GET /v1/patient/waiting-room/online-doctors": [
+      {
+        "status": 404,
+        "json": {
+          "error": "Shop not found"
+        }
+      }
+    ]
+  },
+  "expected": {
+    "requests": [
+      {
+        "route": "GET /v1/patient/waiting-room/online-doctors",
+        "bookingToken": false,
+        "headers": {
+          "Authorization": null
+        },
+        "query": {
+          "shop_uid": "shop-0009"
+        }
+      }
+    ]
+  }
+}

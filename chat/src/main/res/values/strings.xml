@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rx_chat_title">Messages</string>
+    <string name="rx_chat_loading">Loading the conversation…</string>
+    <string name="rx_chat_empty">No messages yet. Write to your doctor here.</string>
+    <string name="rx_chat_offline">You are offline</string>
+    <string name="rx_chat_offline_message">Connect to the internet. The conversation loads as soon as you are back online.</string>
+    <string name="rx_chat_load_failed">The conversation could not be loaded</string>
+    <string name="rx_chat_load_failed_message">Try again in a moment.</string>
+    <string name="rx_chat_unavailable">This chat is not available</string>
+    <string name="rx_chat_unavailable_message">Please contact your practice.</string>
+    <string name="rx_chat_unauthorized">Your access to this chat has ended</string>
+    <string name="rx_chat_unauthorized_message">Try again to open the chat once more.</string>
+    <string name="rx_chat_try_again">Try again</string>
+    <string name="rx_chat_reconnecting">Connection problem. Trying again…</string>
+    <string name="rx_chat_typing">Your doctor is typing…</string>
+    <string name="rx_chat_input_label">Message</string>
+    <string name="rx_chat_send">Send</string>
+    <string name="rx_chat_too_long">This message is too long to send.</string>
+    <string name="rx_chat_sending">Sending…</string>
+    <string name="rx_chat_not_sent">Not sent</string>
+    <string name="rx_chat_send_again">Send again</string>
+    <string name="rx_chat_deleted">This message was deleted.</string>
+    <string name="rx_chat_text_unavailable">This message cannot be shown.</string>
+    <string name="rx_chat_today">Today</string>
+    <string name="rx_chat_yesterday">Yesterday</string>
+    <string name="rx_chat_sender_patient">You</string>
+    <string name="rx_chat_sender_doctor">Your doctor</string>
+    <!-- Names neither the doctor nor a brand: a sender this SDK version does not know. -->
+    <string name="rx_chat_sender_other">Message</string>
+    <!-- What screen readers read for one message: who wrote it, when (or that it is being sent or was not sent), and its text. -->
+    <string name="rx_chat_message_description">%1$s, %2$s: %3$s</string>
+</resources>

@@ -1,0 +1,39 @@
+{
+  "scenario": "leave deletes the entry with the Queue credential",
+  "kind": "client",
+  "steps": [
+    {
+      "call": "leave",
+      "args": {
+        "entry": {
+          "queueUid": "queue-0001",
+          "visitReason": "Medication review"
+        }
+      },
+      "result": {
+        "value": null
+      }
+    }
+  ],
+  "routes": {
+    "DELETE /v1/patient/waiting-room/queue-0001": [
+      {
+        "status": 200,
+        "json": {
+          "message": "Registration cancelled"
+        }
+      }
+    ]
+  },
+  "expected": {
+    "requests": [
+      {
+        "route": "DELETE /v1/patient/waiting-room/queue-0001",
+        "bookingToken": false,
+        "headers": {
+          "Authorization": "Queue queue-0001"
+        }
+      }
+    ]
+  }
+}

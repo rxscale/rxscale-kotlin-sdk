@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rx_chat_title">Nachrichten</string>
+    <string name="rx_chat_loading">Die Unterhaltung wird geladen …</string>
+    <string name="rx_chat_empty">Noch keine Nachrichten. Schreiben Sie hier Ihrer Ärztin oder Ihrem Arzt.</string>
+    <string name="rx_chat_offline">Keine Internetverbindung</string>
+    <string name="rx_chat_offline_message">Verbinden Sie sich mit dem Internet. Die Unterhaltung wird geladen, sobald Sie wieder online sind.</string>
+    <string name="rx_chat_load_failed">Die Unterhaltung konnte nicht geladen werden</string>
+    <string name="rx_chat_load_failed_message">Versuchen Sie es gleich noch einmal.</string>
+    <string name="rx_chat_unavailable">Dieser Chat ist nicht verfügbar</string>
+    <string name="rx_chat_unavailable_message">Bitte wenden Sie sich an Ihre Praxis.</string>
+    <string name="rx_chat_unauthorized">Ihr Zugang zu diesem Chat ist abgelaufen</string>
+    <string name="rx_chat_unauthorized_message">Versuchen Sie es erneut, um den Chat noch einmal zu öffnen.</string>
+    <string name="rx_chat_try_again">Erneut versuchen</string>
+    <string name="rx_chat_reconnecting">Verbindungsproblem. Neuer Versuch …</string>
+    <string name="rx_chat_typing">Ihre Ärztin oder Ihr Arzt schreibt …</string>
+    <string name="rx_chat_input_label">Nachricht</string>
+    <string name="rx_chat_send">Senden</string>
+    <string name="rx_chat_too_long">Diese Nachricht ist zu lang zum Senden.</string>
+    <string name="rx_chat_sending">Wird gesendet …</string>
+    <string name="rx_chat_not_sent">Nicht gesendet</string>
+    <string name="rx_chat_send_again">Erneut senden</string>
+    <string name="rx_chat_deleted">Diese Nachricht wurde gelöscht.</string>
+    <string name="rx_chat_text_unavailable">Diese Nachricht kann nicht angezeigt werden.</string>
+    <string name="rx_chat_today">Heute</string>
+    <string name="rx_chat_yesterday">Gestern</string>
+    <string name="rx_chat_sender_patient">Sie</string>
+    <string name="rx_chat_sender_doctor">Ihre Ärztin oder Ihr Arzt</string>
+    <!-- Names neither the doctor nor a brand: a sender this SDK version does not know. -->
+    <string name="rx_chat_sender_other">Nachricht</string>
+    <string name="rx_chat_message_description">%1$s, %2$s: %3$s</string>
+</resources>

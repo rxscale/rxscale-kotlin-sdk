@@ -1,0 +1,39 @@
+{
+  "scenario": "no doctor online is an empty list",
+  "kind": "client",
+  "steps": [
+    {
+      "call": "onlineDoctors",
+      "args": {
+        "shopUid": "shop-0001"
+      },
+      "result": {
+        "value": []
+      }
+    }
+  ],
+  "routes": {
+    "GET /v1/patient/waiting-room/online-doctors": [
+      {
+        "status": 200,
+        "json": {
+          "doctors": []
+        }
+      }
+    ]
+  },
+  "expected": {
+    "requests": [
+      {
+        "route": "GET /v1/patient/waiting-room/online-doctors",
+        "bookingToken": false,
+        "headers": {
+          "Authorization": null
+        },
+        "query": {
+          "shop_uid": "shop-0001"
+        }
+      }
+    ]
+  }
+}

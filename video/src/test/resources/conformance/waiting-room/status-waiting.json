@@ -1,0 +1,52 @@
+{
+  "scenario": "status sends the queue uid as the Queue credential and reads position, estimated wait and doctors online",
+  "kind": "client",
+  "steps": [
+    {
+      "call": "status",
+      "args": {
+        "entry": {
+          "queueUid": "queue-0001",
+          "visitReason": "Medication review"
+        }
+      },
+      "result": {
+        "value": {
+          "case": "waiting",
+          "position": 3,
+          "estimatedWaitMinutes": 30,
+          "doctorsOnline": 2
+        }
+      }
+    }
+  ],
+  "routes": {
+    "GET /v1/patient/waiting-room/queue-0001/status": [
+      {
+        "status": 200,
+        "json": {
+          "queue_uid": "queue-0001",
+          "status": "WAITING",
+          "position": 3,
+          "estimated_wait_minutes": 30,
+          "any_doctors_online": true,
+          "online_doctor_count": 2,
+          "video_room_id": null,
+          "allocated_at": null
+        }
+      }
+    ]
+  },
+  "expected": {
+    "requests": [
+      {
+        "route": "GET /v1/patient/waiting-room/queue-0001/status",
+        "bookingToken": false,
+        "headers": {
+          "Authorization": "Queue queue-0001"
+        },
+        "text": ""
+      }
+    ]
+  }
+}
